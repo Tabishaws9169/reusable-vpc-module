@@ -1,0 +1,9 @@
+.terraform/./git
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+.terraformrc
+terraform.rc
+.terraform/
